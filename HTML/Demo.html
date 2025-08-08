@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="external.js"></script>
+    <script>
+        function add() {
+            //let a = parseInt(document.getElementById("n1").value);
+            //let b = parseInt(document.getElementById("n2").value);
+            let a=document.myForm.n1.value;
+            let b=document.myForm.n2.value;
+            a = parseFloat(a);
+            b = parseFloat(b);
+            document.getElementById("res").innerHTML = "Sum: " + (a + b);
+        }
+    </script>
+</head>
+
+<body>
+    <button onclick="alert('Button Clicked!')">Click Me</button>
+    <button onclick="showAlert()">Show Alert</button>
+    <h1 id="hh1">Hello</h1>
+    <button onclick="document.getElementById('hh1').innerHTML = 'Welcome!'">Change Text</button>
+
+    <div id="res"></div>
+    <form name="myForm">
+        <input type="number" name="n1" value="0" />
+        <input type="number" name="n2" value="0" />
+
+        <button type="button" onclick="add()">Sum</button>
+    </form>
+
+</body>
+
+</html>

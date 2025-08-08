@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+PL:wght@100..400&family=Rubik+Moonrocks&display=swap');
+
+ /* internal css */
+ p,
+ h1,
+ #hh2 {
+     background-color: yellow;
+ }
+
+ #hh2 {
+     color: green;
+ }
+
+ .para {
+     color: blue;
+     font-size: 20px;
+     font-family: Rubik Moonrocks;
+ }
+
+ article p {
+     background-color: lightblue;
+ }

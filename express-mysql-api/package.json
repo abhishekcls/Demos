@@ -1,0 +1,21 @@
+{
+	"name": "express-mysql-api",
+	"version": "1.0.0",
+	"description": "A simple Express application that connects to MySQL and exposes an API.",
+	"main": "src/app.js",
+	"scripts": {
+		"start": "node src/app.js",
+		"dev": "nodemon src/app.js"
+	},
+	"dependencies": {
+		"cors": "^2.8.5",
+		"express": "^4.17.1",
+		"express-status-monitor": "^1.3.4",
+		"mysql2": "^2.3.3"
+	},
+	"devDependencies": {
+		"nodemon": "^2.0.15"
+	},
+	"author": "",
+	"license": "ISC"
+}

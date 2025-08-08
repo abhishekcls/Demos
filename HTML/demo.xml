@@ -1,0 +1,9 @@
+<Customers>
+    <Customer>
+        <Name>John Doe</Name>
+        <Phone Number="1237890"/>
+    </Customer>
+    <Customer>
+        <Name>Don Doe</Name>
+    </Customer>
+</Customers>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebStorage</title>
+</head>
+<body>
+    <h2 id="hh2"></h2>
+    <h1>sessionStorage</h1>
+   
+    <button onclick="sessionStorage.setItem('fname', 'Abhishek')">setItem</button>
+    <button onclick="document.getElementById('hh2').innerHTML= sessionStorage.getItem('fname')">getItem</button>
+    <button onclick="sessionStorage.removeItem('fname')">removeItem</button>
+
+    <h1>localStorage</h1>
+   
+    <button onclick="localStorage.setItem('lname', 'Samanta')">setItem</button>
+    <button onclick="document.getElementById('hh2').innerHTML= localStorage.getItem('lname')">getItem</button>
+    <button onclick="localStorage.removeItem('lname')">removeItem</button>
+</body>
+</html>
